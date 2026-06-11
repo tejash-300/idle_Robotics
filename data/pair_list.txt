@@ -1,0 +1,6 @@
+# summer_path,winter_path  [OFFICIAL CMU-Seasons .mat correspondences]
+c:\Users\tejash pandey\OneDrive\Desktop\idle_robotics\data\summer\summer_0000.jpg,c:\Users\tejash pandey\OneDrive\Desktop\idle_robotics\data\winter\winter_0000.jpg
+c:\Users\tejash pandey\OneDrive\Desktop\idle_robotics\data\summer\summer_0001.jpg,c:\Users\tejash pandey\OneDrive\Desktop\idle_robotics\data\winter\winter_0001.jpg
+c:\Users\tejash pandey\OneDrive\Desktop\idle_robotics\data\summer\summer_0002.jpg,c:\Users\tejash pandey\OneDrive\Desktop\idle_robotics\data\winter\winter_0002.jpg
+c:\Users\tejash pandey\OneDrive\Desktop\idle_robotics\data\summer\summer_0003.jpg,c:\Users\tejash pandey\OneDrive\Desktop\idle_robotics\data\winter\winter_0003.jpg
+c:\Users\tejash pandey\OneDrive\Desktop\idle_robotics\data\summer\summer_0004.jpg,c:\Users\tejash pandey\OneDrive\Desktop\idle_robotics\data\winter\winter_0004.jpg

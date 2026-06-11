@@ -1,0 +1,43 @@
+# Claude Code internal files
+.claude/
+
+# Large dataset files -- do NOT commit
+data/images.zip
+data/*.zip
+data/*.tgz
+data/*.tar.gz
+
+# PyTorch model cache (auto-downloaded on first run)
+~/.cache/torch/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temp / debug files
+unicode_report.txt
+*.log

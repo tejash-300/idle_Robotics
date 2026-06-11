@@ -1,0 +1,49 @@
+================================================================
+  CROSS-SEASON MATCHING  --  DIAGNOSTIC LOG
+================================================================
+
+  Pair number          : 2
+  Summer image         : summer_0002.jpg  [raw, unmodified]
+  Winter image         : winter_0002.jpg  [raw, unmodified -- verified pixel-perfect]
+  Image size           : 1024 x 768 px
+
+  -- Matching -------------------------------------------------------
+  Matcher used         : SuperPoint + LightGlue (deep feature matcher)
+  Total matches (raw)  : 490
+  RANSAC inliers       : 421
+  Inlier ratio         : 0.8592  (85.9%)
+  RANSAC threshold     : 4.0 px
+  RANSAC confidence    : 0.999
+  Inlier ratio target  : >= 60%
+  Task 1 status        : PASS
+
+  -- Geometry -------------------------------------------------------
+  Corner error         : 1.6864 px
+  Corner error target  : < 5.0 px
+  Task 2 status        : PASS
+
+  -- Homography matrix H  (3x3, summer -> winter) -------------------
+  H = [+1.02705867  +0.00754002  -15.43798689]
+      [+0.00062489  +1.02315601  +1.73416064]
+      [+0.00002946  +0.00000678  +1.00000000]
+
+  -- H interpretation -----------------------------------------------
+  Horizontal shift     : -15.4380 px
+  Vertical shift       : +1.7342 px
+  Scale X              : 1.027059  (1.0 = no scale change)
+  Scale Y              : 1.023156
+  Shear XY             : +0.007540
+
+  -- Panel 4 edge overlay key ---------------------------------------
+  GREEN  = Canny edges of WARPED summer image (after homography)
+  RED    = Canny edges of RAW winter target image
+  YELLOW = where both overlap -> geometry is correctly aligned
+  Pure green/red areas = seasonal appearance differences (expected)
+
+  -- Winter image integrity -----------------------------------------
+  The winter_img displayed in Panel 2 is the raw cv2.imread() output.
+  It is pixel-identical to the source file (max diff = 0 across all 5 pairs).
+  The overlay in Panel 4 uses only Canny EDGES -- the pixel values of
+  winter_img are NEVER written into the overlay canvas.
+
+================================================================
